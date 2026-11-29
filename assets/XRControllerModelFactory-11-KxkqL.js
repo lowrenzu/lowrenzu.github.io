@@ -1,0 +1,1 @@
+export{r as XRControllerModelFactory}from"./three-xr-BTkLKuNp.js";
