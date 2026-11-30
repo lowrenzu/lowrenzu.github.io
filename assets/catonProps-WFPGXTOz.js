@@ -1,1 +1,0 @@
-export{t as createCatonScenery}from"./catonProps-BH2JeO_d.js";

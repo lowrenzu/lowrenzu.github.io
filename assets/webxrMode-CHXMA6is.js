@@ -1,1 +1,0 @@
-export{t as setupLakeVR,n as setupMaquetteXR}from"./webxrMode-D2u-9HoL.js";

@@ -1,1 +1,0 @@
-export{n as XREstimatedLight}from"./three-xr-BTkLKuNp.js";
