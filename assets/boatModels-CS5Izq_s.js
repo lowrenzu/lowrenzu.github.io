@@ -1,0 +1,1 @@
+export{t as createDetailedBoatFleet}from"./boatModels-Z5XKFpvs.js";

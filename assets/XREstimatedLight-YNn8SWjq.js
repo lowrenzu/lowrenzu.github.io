@@ -1,0 +1,1 @@
+export{n as XREstimatedLight}from"./three-xr-CQ8LiPfM.js";

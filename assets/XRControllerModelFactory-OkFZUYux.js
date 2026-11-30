@@ -1,0 +1,1 @@
+export{r as XRControllerModelFactory}from"./three-xr-CQ8LiPfM.js";

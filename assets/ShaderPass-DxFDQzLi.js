@@ -1,0 +1,1 @@
+export{s as ShaderPass}from"./three-post-DQ7Aj71a.js";

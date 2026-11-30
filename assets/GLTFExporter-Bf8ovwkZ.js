@@ -1,0 +1,1 @@
+export{t as GLTFExporter}from"./three-exporters-C5zDDtid.js";
