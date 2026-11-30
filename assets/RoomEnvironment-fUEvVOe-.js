@@ -1,0 +1,1 @@
+export{n as RoomEnvironment}from"./three-addons-Bhkz3D9z.js";
