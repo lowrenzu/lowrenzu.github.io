@@ -1,0 +1,1 @@
+export{t as createCatonScenery}from"./catonProps-D61MS1Xg.js";

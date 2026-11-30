@@ -1,0 +1,1 @@
+export{t as createBeaurivageScenery}from"./beaurivageProps-CBdcX4ar.js";
