@@ -45,6 +45,9 @@ import{D as e,j as t,x as n}from"./three-math-BIK3jXBq.js";function r({camera:r,
     @media (max-width: 1140px) {
       body.walk-mode #walk-hint { display: none !important; }
     }
+    @media (max-width: 640px) {
+      #walk-btn { bottom: 102px; left: 10px; }
+    }
     body.walk-mode #walk-btn { bottom: 14px; }
     body.walk-mode #walk-hint { bottom: 14px; left: 162px; }
     body.walk-mode #walk-portal-prompt { bottom: 54px; }
