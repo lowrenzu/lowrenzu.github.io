@@ -15,7 +15,10 @@ import{D as e,j as t,x as n}from"./three-math-BIK3jXBq.js";function r({camera:r,
     }
     #walk-btn:hover:not(.active) { border-color: rgba(125, 196, 242, 0.5); background: rgba(125, 196, 242, 0.14); color: #fff; transform: translateY(-1px); }
     #walk-btn.active {
-      background: #f2f5f8 !important; border-color: transparent !important; color: #0a0f16 !important;
+      background: linear-gradient(180deg, rgba(125, 196, 242, 0.26), rgba(125, 196, 242, 0.12)), rgba(14, 22, 34, 0.86) !important;
+      border-color: rgba(125, 196, 242, 0.56) !important;
+      color: #f5f9ff !important;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 8px 20px -10px rgba(125, 196, 242, 0.62) !important;
     }
     #walk-hint {
       position: fixed; bottom: 86px; left: 164px; z-index: 25;
@@ -28,13 +31,19 @@ import{D as e,j as t,x as n}from"./three-math-BIK3jXBq.js";function r({camera:r,
       position: fixed; bottom: 96px; left: 50%; transform: translateX(-50%); z-index: 27;
       height: 38px; padding: 0 16px; border-radius: 8px; cursor: pointer;
       font: 400 12.5px/1 "IBM Plex Sans Variable", "IBM Plex Sans", system-ui, sans-serif;
-      color: #0a0f16; background: #f2f5f8;
-      border: 1px solid transparent;
-      box-shadow: 0 16px 36px -14px rgba(0, 0, 0, 0.75);
+      color: #f5f9ff;
+      background: linear-gradient(135deg, rgba(125, 196, 242, 0.34), rgba(14, 24, 38, 0.90));
+      border: 1px solid rgba(125, 196, 242, 0.58);
+      backdrop-filter: saturate(160%) blur(18px); -webkit-backdrop-filter: saturate(160%) blur(18px);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 16px 36px -14px rgba(0, 0, 0, 0.8);
       display: none; align-items: center; gap: 8px; white-space: nowrap;
-      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s, border-color 0.25s;
     }
-    #walk-portal-prompt:hover { background: #ffffff; transform: translateX(-50%) translateY(-1px); }
+    #walk-portal-prompt:hover {
+      background: linear-gradient(135deg, rgba(125, 196, 242, 0.48), rgba(18, 32, 50, 0.94));
+      border-color: rgba(159, 210, 245, 0.85);
+      transform: translateX(-50%) translateY(-1px);
+    }
     #walk-minimap {
       position: fixed; bottom: 54px; right: 18px; z-index: 26;
       width: 136px; height: 136px; border-radius: 12px;

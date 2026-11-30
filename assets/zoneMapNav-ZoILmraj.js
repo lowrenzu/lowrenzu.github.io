@@ -165,17 +165,18 @@ import{D as e,Qt as t,Zr as n,g as r,gn as i,j as a,k as o,ui as s}from"./three-
       border-top: 1px solid rgba(255, 255, 255, 0.06);
     }
     html body .zm-chip {
-      padding: 3px 7px;
+      padding: 4px 8px;
       border-radius: 7px;
-      background: rgba(255, 255, 255, 0.05);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.07);
       color: var(--muted);
-      font-size: 10.5px;
+      font-size: 11px;
       text-decoration: none;
       white-space: nowrap;
-      transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease, transform 0.12s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: background 0.22s cubic-bezier(0.22, 1, 0.36, 1), color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease, transform 0.14s cubic-bezier(0.22, 1, 0.36, 1);
     }
     html body .zm-chip:active {
-      transform: scale(0.95);
+      transform: scale(0.96);
     }
     html body #zone-map-card.expanded .zm-chip {
       padding: 5px 10px;
@@ -183,14 +184,16 @@ import{D as e,Qt as t,Zr as n,g as r,gn as i,j as a,k as o,ui as s}from"./three-
     }
     html body .zm-chip:hover,
     html body .zm-chip.hovered {
-      background: rgba(255, 255, 255, 0.13);
-      color: #fff;
-      box-shadow: 0 0 0 1px rgba(255, 209, 102, 0.55);
+      background: rgba(125, 196, 242, 0.14);
+      border-color: rgba(125, 196, 242, 0.45);
+      color: #ffffff;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
     }
     html body .zm-chip.active {
-      background: var(--accent-soft);
-      color: #e0f2fe;
-      box-shadow: 0 0 0 1px var(--accent-border);
+      background: linear-gradient(180deg, rgba(125, 196, 242, 0.26), rgba(125, 196, 242, 0.12));
+      border-color: rgba(125, 196, 242, 0.56);
+      color: #f5f9ff;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 6px 16px -8px rgba(125, 196, 242, 0.62);
     }
     @media (min-width: 641px) {
       html body:has(#zone-map-card.collapsed) #archeo-card {
@@ -217,7 +220,7 @@ import{D as e,Qt as t,Zr as n,g as r,gn as i,j as a,k as o,ui as s}from"./three-
         top: 104px;
       }
     }
-  `,document.head.appendChild(e)}var pe=y.filter(e=>e.box).toSorted((e,t)=>e.box.len*e.box.wid-t.box.len*t.box.wid);function me(e,t,n,r=0){let i=e-n.cx,a=t-n.cz,o=Math.cos(n.theta||0),s=Math.sin(n.theta||0),c=i*o+a*s,l=-i*s+a*o;return Math.abs(c)<=n.len*.5+r&&Math.abs(l)<=n.wid*.5+r}function b({activeZone:de=`lac`,initialCollapsed:b=window.innerWidth<640,onSelectZone:x=null,onClickLakePoint:he=null}={}){fe();let S=de,C=null,w=document.createElement(`div`);w.id=`zone-map-backdrop`,document.body.appendChild(w);let T=document.createElement(`aside`);T.id=`zone-map-card`,T.setAttribute(`aria-label`,`Carte 3D des zones du lac`),b&&T.classList.add(`collapsed`),T.innerHTML=`
+  `,document.head.appendChild(e)}var pe=y.filter(e=>e.box).toSorted((e,t)=>e.box.len*e.box.wid-t.box.len*t.box.wid);function me(e,t,n,r=0){let i=e-n.cx,a=t-n.cz,o=Math.cos(n.theta||0),s=Math.sin(n.theta||0),c=i*o+a*s,l=-i*s+a*o;return Math.abs(c)<=n.len*.5+r&&Math.abs(l)<=n.wid*.5+r}function b({activeZone:de=`lac`,initialCollapsed:b=window.innerWidth<640||window.innerHeight<520,onSelectZone:x=null,onClickLakePoint:he=null}={}){fe();let S=de,C=null,w=document.createElement(`div`);w.id=`zone-map-backdrop`,document.body.appendChild(w);let T=document.createElement(`aside`);T.id=`zone-map-card`,T.setAttribute(`aria-label`,`Carte 3D des zones du lac`),b&&T.classList.add(`collapsed`),T.innerHTML=`
     <div class="zm-head">
       <div class="zm-title-wrap" id="zm-head-toggle" title="Afficher ou replier la carte des zones">
         <span class="zm-dot"></span>

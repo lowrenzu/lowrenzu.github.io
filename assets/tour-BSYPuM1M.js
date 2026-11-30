@@ -351,8 +351,16 @@ import{D as e,j as t}from"./three-math-BIK3jXBq.js";var n=68,r=[{id:`lac`,start:
       box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lt-accent) 55%, transparent) !important;
       color: #fff !important; translate: 0 -1px;
     }
-    :is(.lt-btn.primary, .lt-link.primary) { background: #f2f5f8 !important; color: #0a0f16 !important; box-shadow: 0 10px 26px -12px color-mix(in srgb, var(--lt-accent) 70%, transparent) !important; }
-    :is(.lt-btn.primary, .lt-link.primary):hover { background: linear-gradient(100deg, color-mix(in srgb, var(--lt-accent) 45%, #fff), #fff) !important; color: #0a0f16 !important; }
+    :is(.lt-btn.primary, .lt-link.primary) {
+      background: linear-gradient(135deg, color-mix(in srgb, var(--lt-accent) 34%, #0f1c2e), color-mix(in srgb, var(--lt-accent) 16%, #0a1220)) !important;
+      color: #f5f9ff !important;
+      box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lt-accent) 58%, rgba(255, 255, 255, 0.2)), 0 10px 26px -12px color-mix(in srgb, var(--lt-accent) 68%, transparent) !important;
+    }
+    :is(.lt-btn.primary, .lt-link.primary):hover {
+      background: linear-gradient(135deg, color-mix(in srgb, var(--lt-accent) 46%, #13253c), color-mix(in srgb, var(--lt-accent) 24%, #0d1a2c)) !important;
+      box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lt-accent) 78%, #ffffff), 0 14px 32px -12px color-mix(in srgb, var(--lt-accent) 78%, transparent) !important;
+      color: #ffffff !important;
+    }
     .lt-nav { border-top-color: rgba(255, 255, 255, 0.07) !important; padding-top: 12px !important; }
     #lt-dock { padding: 8px !important; }
     .lt-ep { border-radius: 8px !important; background: transparent !important; box-shadow: none !important; transition: background 0.25s var(--lt-ease), color 0.25s var(--lt-ease) !important; }
