@@ -1,0 +1,1 @@
+function e(e){let t=Math.max(e.len,e.wid),n=t*.78,r=Math.max(140,t*.48);return{target:[e.cx,e.cz],pos:[e.cx+n*.35,r,e.cz+n*.94]}}function t(t){let n=e(t);return`./carte.html#v=${[n.target[0],n.target[1],n.pos[0],n.pos[1],n.pos[2]].map(e=>Math.round(e)).join(`,`)}`}export{e as n,t};

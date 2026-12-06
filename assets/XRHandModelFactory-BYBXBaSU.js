@@ -1,0 +1,1 @@
+export{t as XRHandModelFactory}from"./three-xr-CR48xDm4.js";

@@ -1,1 +1,0 @@
-export{t as createBeaurivageScenery}from"./beaurivageProps-58duIZ79.js";

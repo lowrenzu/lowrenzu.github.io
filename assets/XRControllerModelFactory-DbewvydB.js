@@ -1,0 +1,1 @@
+export{n as XRControllerModelFactory}from"./three-xr-CR48xDm4.js";

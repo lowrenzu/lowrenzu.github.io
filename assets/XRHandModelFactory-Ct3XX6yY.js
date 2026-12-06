@@ -1,1 +1,0 @@
-export{t as XRHandModelFactory}from"./three-xr-CQ8LiPfM.js";
