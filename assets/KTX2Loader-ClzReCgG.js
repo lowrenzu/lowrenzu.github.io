@@ -1,1 +1,0 @@
-export{t as KTX2Loader}from"./three-loaders-DPXqYa-d.js";
