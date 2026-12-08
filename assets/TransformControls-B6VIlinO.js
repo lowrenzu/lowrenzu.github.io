@@ -1,0 +1,1 @@
+export{t as TransformControls}from"./three-transform-BYr-MxO0.js";

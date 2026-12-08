@@ -1,0 +1,1 @@
+export{r as GLTFLoader}from"./three-loaders-CQj4a5SW.js";

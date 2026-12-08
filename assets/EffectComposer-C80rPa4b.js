@@ -1,1 +1,0 @@
-export{o as EffectComposer}from"./three-post-C_n0cUJG.js";

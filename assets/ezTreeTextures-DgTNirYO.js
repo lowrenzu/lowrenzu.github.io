@@ -1,0 +1,1 @@
+export{t as getBarkTexture,n as getBeachGrassTexture,r as getLeafTexture,i as getReedTexture}from"./ezTreeTextures-BnaSOVPb.js";

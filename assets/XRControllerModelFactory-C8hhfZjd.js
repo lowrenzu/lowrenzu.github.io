@@ -1,0 +1,1 @@
+export{n as XRControllerModelFactory}from"./three-xr-Dy9UYTV4.js";

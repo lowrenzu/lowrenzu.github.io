@@ -1,0 +1,1 @@
+export{n as DRACOLoader}from"./three-loaders-CQj4a5SW.js";

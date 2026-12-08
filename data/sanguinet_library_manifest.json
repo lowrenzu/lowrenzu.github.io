@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07T00:32:47.913Z",
-  "totalCount": 514,
+  "generatedAt": "2026-12-07T21:15:02.102Z",
+  "totalCount": 525,
   "byLayer": {
     "voirie": 30,
     "herbe": 50,
     "plantes": 32,
     "arbres": 81,
-    "details": 147,
-    "mobilier": 80,
-    "batiments": 69,
+    "details": 149,
+    "mobilier": 83,
+    "batiments": 75,
     "vie": 25
   },
   "items": [
@@ -440,11 +440,11 @@
       "family": "Ports & Accès",
       "source": "glb",
       "url": "/models/jetee_beton_etroite_module.glb",
-      "kb": 2.9,
+      "kb": 1.5,
       "lods": {
         "lod0": {
           "url": "/models/jetee_beton_etroite_module.glb",
-          "kb": 2.9
+          "kb": 1.5
         }
       },
       "placeable": true,
@@ -779,11 +779,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -801,11 +801,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -823,11 +823,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -845,11 +845,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -867,11 +867,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -889,11 +889,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -911,11 +911,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -933,11 +933,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -955,11 +955,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -977,11 +977,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -999,11 +999,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1021,11 +1021,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1087,11 +1087,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1109,11 +1109,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1131,11 +1131,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1307,11 +1307,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1329,11 +1329,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1351,11 +1351,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1373,11 +1373,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1439,11 +1439,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1461,11 +1461,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1483,11 +1483,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1571,11 +1571,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1593,11 +1593,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1615,11 +1615,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1637,11 +1637,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1659,11 +1659,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1681,11 +1681,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/herbes_prairie_4k_hq.glb",
-      "kb": 961.9,
+      "kb": 978.9,
       "lods": {
         "lod0": {
           "url": "/props_v2/herbes_prairie_4k_hq.glb",
-          "kb": 961.9
+          "kb": 978.9
         }
       },
       "placeable": true,
@@ -1765,11 +1765,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -1787,11 +1787,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -1809,11 +1809,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_feuillus_hq.glb",
-      "kb": 1048.6,
+      "kb": 988.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_feuillus_hq.glb",
-          "kb": 1048.6
+          "kb": 988.3
         }
       },
       "placeable": true,
@@ -1853,11 +1853,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_feuillus_hq.glb",
-      "kb": 1048.6,
+      "kb": 988.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_feuillus_hq.glb",
-          "kb": 1048.6
+          "kb": 988.3
         }
       },
       "placeable": true,
@@ -1897,11 +1897,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_feuillus_hq.glb",
-      "kb": 1048.6,
+      "kb": 988.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_feuillus_hq.glb",
-          "kb": 1048.6
+          "kb": 988.3
         }
       },
       "placeable": true,
@@ -1999,11 +1999,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -2021,11 +2021,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -2043,11 +2043,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_feuillus_hq.glb",
-      "kb": 1048.6,
+      "kb": 988.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_feuillus_hq.glb",
-          "kb": 1048.6
+          "kb": 988.3
         }
       },
       "placeable": true,
@@ -2065,11 +2065,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_foret_landes_hq.glb",
-      "kb": 766.2,
+      "kb": 646.4,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_landes_hq.glb",
-          "kb": 766.2
+          "kb": 646.4
         }
       },
       "placeable": true,
@@ -2159,11 +2159,11 @@
       "family": "Flore Lac & Landes",
       "source": "glb",
       "url": "/models/lobelie_dortmann.glb",
-      "kb": 9,
+      "kb": 2.7,
       "lods": {
         "lod0": {
           "url": "/models/lobelie_dortmann.glb",
-          "kb": 9
+          "kb": 2.7
         }
       },
       "placeable": true,
@@ -2199,11 +2199,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_foret_landes_hq.glb",
-      "kb": 766.2,
+      "kb": 646.4,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_landes_hq.glb",
-          "kb": 766.2
+          "kb": 646.4
         }
       },
       "placeable": true,
@@ -2297,11 +2297,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -2355,11 +2355,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_foret_landes_hq.glb",
-      "kb": 766.2,
+      "kb": 646.4,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_landes_hq.glb",
-          "kb": 766.2
+          "kb": 646.4
         }
       },
       "placeable": true,
@@ -2377,11 +2377,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_foret_landes_hq.glb",
-      "kb": 766.2,
+      "kb": 646.4,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_landes_hq.glb",
-          "kb": 766.2
+          "kb": 646.4
         }
       },
       "placeable": true,
@@ -2399,11 +2399,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -2421,11 +2421,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_automne_hq.glb",
-      "kb": 1054.4,
+      "kb": 1055.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_automne_hq.glb",
-          "kb": 1054.4
+          "kb": 1055.3
         }
       },
       "placeable": true,
@@ -2443,11 +2443,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_feuillus_hq.glb",
-      "kb": 1048.6,
+      "kb": 988.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_feuillus_hq.glb",
-          "kb": 1048.6
+          "kb": 988.3
         }
       },
       "placeable": true,
@@ -2465,11 +2465,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_feuillus_hq.glb",
-      "kb": 1048.6,
+      "kb": 988.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_feuillus_hq.glb",
-          "kb": 1048.6
+          "kb": 988.3
         }
       },
       "placeable": true,
@@ -2487,11 +2487,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -2509,11 +2509,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_automne_hq.glb",
-      "kb": 1054.4,
+      "kb": 1055.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_automne_hq.glb",
-          "kb": 1054.4
+          "kb": 1055.3
         }
       },
       "placeable": true,
@@ -2531,11 +2531,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_automne_hq.glb",
-      "kb": 1054.4,
+      "kb": 1055.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_automne_hq.glb",
-          "kb": 1054.4
+          "kb": 1055.3
         }
       },
       "placeable": true,
@@ -2553,11 +2553,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -2575,11 +2575,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_feuillus_hq.glb",
-      "kb": 1048.6,
+      "kb": 988.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_feuillus_hq.glb",
-          "kb": 1048.6
+          "kb": 988.3
         }
       },
       "placeable": true,
@@ -2597,11 +2597,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_feuillus_hq.glb",
-      "kb": 1048.6,
+      "kb": 988.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_feuillus_hq.glb",
-          "kb": 1048.6
+          "kb": 988.3
         }
       },
       "placeable": true,
@@ -2619,11 +2619,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_feuillus_hq.glb",
-      "kb": 1048.6,
+      "kb": 988.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_feuillus_hq.glb",
-          "kb": 1048.6
+          "kb": 988.3
         }
       },
       "placeable": true,
@@ -2641,11 +2641,11 @@
       "foliage": false,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -2663,11 +2663,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_automne_hq.glb",
-      "kb": 1054.4,
+      "kb": 1055.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_automne_hq.glb",
-          "kb": 1054.4
+          "kb": 1055.3
         }
       },
       "placeable": true,
@@ -2685,11 +2685,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_foret_landes_hq.glb",
-      "kb": 766.2,
+      "kb": 646.4,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_landes_hq.glb",
-          "kb": 766.2
+          "kb": 646.4
         }
       },
       "placeable": true,
@@ -2707,11 +2707,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -2773,11 +2773,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -2795,11 +2795,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -2817,11 +2817,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -2839,11 +2839,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -2861,11 +2861,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -2883,11 +2883,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -2905,11 +2905,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -2927,11 +2927,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -2949,11 +2949,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_feuillus_hq.glb",
-      "kb": 1048.6,
+      "kb": 988.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_feuillus_hq.glb",
-          "kb": 1048.6
+          "kb": 988.3
         }
       },
       "placeable": true,
@@ -2971,11 +2971,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_feuillus_hq.glb",
-      "kb": 1048.6,
+      "kb": 988.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_feuillus_hq.glb",
-          "kb": 1048.6
+          "kb": 988.3
         }
       },
       "placeable": true,
@@ -2993,11 +2993,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_feuillus_hq.glb",
-      "kb": 1048.6,
+      "kb": 988.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_feuillus_hq.glb",
-          "kb": 1048.6
+          "kb": 988.3
         }
       },
       "placeable": true,
@@ -3015,11 +3015,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_foret_landes_hq.glb",
-      "kb": 766.2,
+      "kb": 646.4,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_landes_hq.glb",
-          "kb": 766.2
+          "kb": 646.4
         }
       },
       "placeable": true,
@@ -3037,11 +3037,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_foret_landes_hq.glb",
-      "kb": 766.2,
+      "kb": 646.4,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_landes_hq.glb",
-          "kb": 766.2
+          "kb": 646.4
         }
       },
       "placeable": true,
@@ -3059,11 +3059,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_feuillus_hq.glb",
-      "kb": 1048.6,
+      "kb": 988.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_feuillus_hq.glb",
-          "kb": 1048.6
+          "kb": 988.3
         }
       },
       "placeable": true,
@@ -3081,11 +3081,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_feuillus_hq.glb",
-      "kb": 1048.6,
+      "kb": 988.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_feuillus_hq.glb",
-          "kb": 1048.6
+          "kb": 988.3
         }
       },
       "placeable": true,
@@ -3103,11 +3103,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_feuillus_hq.glb",
-      "kb": 1048.6,
+      "kb": 988.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_feuillus_hq.glb",
-          "kb": 1048.6
+          "kb": 988.3
         }
       },
       "placeable": true,
@@ -3125,11 +3125,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_automne_hq.glb",
-      "kb": 1054.4,
+      "kb": 1055.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_automne_hq.glb",
-          "kb": 1054.4
+          "kb": 1055.3
         }
       },
       "placeable": true,
@@ -3147,11 +3147,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -3169,11 +3169,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_foret_landes_hq.glb",
-      "kb": 766.2,
+      "kb": 646.4,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_landes_hq.glb",
-          "kb": 766.2
+          "kb": 646.4
         }
       },
       "placeable": true,
@@ -3191,11 +3191,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_feuillus_hq.glb",
-      "kb": 1048.6,
+      "kb": 988.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_feuillus_hq.glb",
-          "kb": 1048.6
+          "kb": 988.3
         }
       },
       "placeable": true,
@@ -3213,11 +3213,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_foret_landes_hq.glb",
-      "kb": 766.2,
+      "kb": 646.4,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_landes_hq.glb",
-          "kb": 766.2
+          "kb": 646.4
         }
       },
       "placeable": true,
@@ -3235,11 +3235,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_foret_landes_hq.glb",
-      "kb": 766.2,
+      "kb": 646.4,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_landes_hq.glb",
-          "kb": 766.2
+          "kb": 646.4
         }
       },
       "placeable": true,
@@ -3257,11 +3257,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_foret_landes_hq.glb",
-      "kb": 766.2,
+      "kb": 646.4,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_landes_hq.glb",
-          "kb": 766.2
+          "kb": 646.4
         }
       },
       "placeable": true,
@@ -3279,11 +3279,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -3301,11 +3301,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -3323,11 +3323,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_automne_hq.glb",
-      "kb": 1054.4,
+      "kb": 1055.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_automne_hq.glb",
-          "kb": 1054.4
+          "kb": 1055.3
         }
       },
       "placeable": true,
@@ -3345,11 +3345,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -3367,11 +3367,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_feuillus_hq.glb",
-      "kb": 1048.6,
+      "kb": 988.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_feuillus_hq.glb",
-          "kb": 1048.6
+          "kb": 988.3
         }
       },
       "placeable": true,
@@ -3389,11 +3389,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -3411,11 +3411,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_foret_landes_hq.glb",
-      "kb": 766.2,
+      "kb": 646.4,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_landes_hq.glb",
-          "kb": 766.2
+          "kb": 646.4
         }
       },
       "placeable": true,
@@ -3455,11 +3455,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -3477,11 +3477,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_automne_hq.glb",
-      "kb": 1054.4,
+      "kb": 1055.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_automne_hq.glb",
-          "kb": 1054.4
+          "kb": 1055.3
         }
       },
       "placeable": true,
@@ -3499,11 +3499,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -3521,11 +3521,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -3543,11 +3543,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_automne_hq.glb",
-      "kb": 1054.4,
+      "kb": 1055.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_automne_hq.glb",
-          "kb": 1054.4
+          "kb": 1055.3
         }
       },
       "placeable": true,
@@ -3565,11 +3565,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -3587,11 +3587,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_automne_hq.glb",
-      "kb": 1054.4,
+      "kb": 1055.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_automne_hq.glb",
-          "kb": 1054.4
+          "kb": 1055.3
         }
       },
       "placeable": true,
@@ -3609,11 +3609,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -3631,11 +3631,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -3653,11 +3653,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_foret_landes_hq.glb",
-      "kb": 766.2,
+      "kb": 646.4,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_landes_hq.glb",
-          "kb": 766.2
+          "kb": 646.4
         }
       },
       "placeable": true,
@@ -3675,11 +3675,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_foret_landes_hq.glb",
-      "kb": 766.2,
+      "kb": 646.4,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_landes_hq.glb",
-          "kb": 766.2
+          "kb": 646.4
         }
       },
       "placeable": true,
@@ -3722,11 +3722,11 @@
       "foliage": false,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -3744,11 +3744,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -3766,11 +3766,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -3788,11 +3788,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -3810,11 +3810,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -3832,11 +3832,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -3854,11 +3854,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -3898,11 +3898,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -3920,11 +3920,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_automne_hq.glb",
-      "kb": 1054.4,
+      "kb": 1055.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_automne_hq.glb",
-          "kb": 1054.4
+          "kb": 1055.3
         }
       },
       "placeable": true,
@@ -3942,11 +3942,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_automne_hq.glb",
-      "kb": 1054.4,
+      "kb": 1055.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_automne_hq.glb",
-          "kb": 1054.4
+          "kb": 1055.3
         }
       },
       "placeable": true,
@@ -3964,11 +3964,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -3986,11 +3986,11 @@
       "foliage": false,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -4008,11 +4008,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -4030,11 +4030,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -4052,11 +4052,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -4074,11 +4074,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -4096,11 +4096,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -4118,11 +4118,11 @@
       "foliage": true,
       "naturalFoliage": false,
       "url": "/props_v2/arbres_coniferes_hq.glb",
-      "kb": 888.4,
+      "kb": 751.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_coniferes_hq.glb",
-          "kb": 888.4
+          "kb": 751.3
         }
       },
       "placeable": true,
@@ -4140,11 +4140,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_automne_hq.glb",
-      "kb": 1054.4,
+      "kb": 1055.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_automne_hq.glb",
-          "kb": 1054.4
+          "kb": 1055.3
         }
       },
       "placeable": true,
@@ -4162,11 +4162,11 @@
       "foliage": true,
       "naturalFoliage": true,
       "url": "/props_v2/arbres_foret_ete_hq.glb",
-      "kb": 2003.7,
+      "kb": 2003.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/arbres_foret_ete_hq.glb",
-          "kb": 2003.7
+          "kb": 2003.2
         }
       },
       "placeable": true,
@@ -4327,6 +4327,24 @@
       "animated": false
     },
     {
+      "id": "props_v2_enrochement_berge_lac_hq",
+      "stem": "enrochement_berge_lac_hq",
+      "label": "Bloc d’enrochement alios de berge (HQ)",
+      "layer": "details",
+      "family": "Rochers & Galets HQ",
+      "source": "glb",
+      "url": "/props_v2/enrochement_berge_lac_hq.glb",
+      "kb": 277.5,
+      "lods": {
+        "lod0": {
+          "url": "/props_v2/enrochement_berge_lac_hq.glb",
+          "kb": 277.5
+        }
+      },
+      "placeable": true,
+      "animated": false
+    },
+    {
       "id": "models_rocks_rock_boulder_049",
       "stem": "rock_boulder_049",
       "label": "Bloc rocheux A 4K (Cycles)",
@@ -4374,11 +4392,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_berges_hq.glb",
-      "kb": 298.4,
+      "kb": 266.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_berges_hq.glb",
-          "kb": 298.4
+          "kb": 266.2
         }
       },
       "placeable": true,
@@ -4396,11 +4414,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_berges_hq.glb",
-      "kb": 298.4,
+      "kb": 266.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_berges_hq.glb",
-          "kb": 298.4
+          "kb": 266.2
         }
       },
       "placeable": true,
@@ -4418,11 +4436,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_berges_hq.glb",
-      "kb": 298.4,
+      "kb": 266.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_berges_hq.glb",
-          "kb": 298.4
+          "kb": 266.2
         }
       },
       "placeable": true,
@@ -4440,11 +4458,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -4462,11 +4480,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -4484,11 +4502,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -4506,11 +4524,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -4528,11 +4546,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -4550,11 +4568,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -4572,11 +4590,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -4594,11 +4612,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -4616,11 +4634,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -4782,11 +4800,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -4804,11 +4822,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -4905,11 +4923,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -4967,11 +4985,11 @@
       "family": "Plages & Loisirs",
       "source": "glb",
       "url": "/models/drapeau_baignade_orange.glb",
-      "kb": 2.1,
+      "kb": 1.3,
       "lods": {
         "lod0": {
           "url": "/models/drapeau_baignade_orange.glb",
-          "kb": 2.1
+          "kb": 1.3
         }
       },
       "placeable": true,
@@ -4985,11 +5003,11 @@
       "family": "Plages & Loisirs",
       "source": "glb",
       "url": "/models/drapeau_baignade_rouge.glb",
-      "kb": 2.1,
+      "kb": 1.3,
       "lods": {
         "lod0": {
           "url": "/models/drapeau_baignade_rouge.glb",
-          "kb": 2.1
+          "kb": 1.3
         }
       },
       "placeable": true,
@@ -5043,11 +5061,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -5105,7 +5123,7 @@
         },
         "lod1": {
           "url": "/models/filet_volley_lod1.glb",
-          "kb": 3.7
+          "kb": 1.6
         }
       },
       "placeable": true,
@@ -5233,11 +5251,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -5255,11 +5273,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -5277,11 +5295,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -5299,11 +5317,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -5321,11 +5339,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -5343,11 +5361,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -5365,11 +5383,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -5467,11 +5485,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -5572,7 +5590,7 @@
         },
         "lod1": {
           "url": "/models/pirogue_galloromaine_pin_arrondie_lod1.glb",
-          "kb": 10
+          "kb": 2.6
         }
       },
       "placeable": true,
@@ -5594,7 +5612,7 @@
         },
         "lod1": {
           "url": "/models/pirogue_n1_medievale_chene_lod1.glb",
-          "kb": 10
+          "kb": 2.4
         }
       },
       "placeable": true,
@@ -5616,7 +5634,7 @@
         },
         "lod1": {
           "url": "/models/pirogue_n10_courte_pin_lod1.glb",
-          "kb": 10.1
+          "kb": 2.5
         }
       },
       "placeable": true,
@@ -5638,7 +5656,7 @@
         },
         "lod1": {
           "url": "/models/pirogue_n20_bronze_chene_lod1.glb",
-          "kb": 10.1
+          "kb": 2.6
         }
       },
       "placeable": true,
@@ -5660,7 +5678,7 @@
         },
         "lod1": {
           "url": "/models/pirogue_n22_bronze_chene_lod1.glb",
-          "kb": 10.1
+          "kb": 2.6
         }
       },
       "placeable": true,
@@ -5682,7 +5700,7 @@
         },
         "lod1": {
           "url": "/models/pirogue_n23_pin_chevilles_lod1.glb",
-          "kb": 10
+          "kb": 2.6
         }
       },
       "placeable": true,
@@ -5704,7 +5722,7 @@
         },
         "lod1": {
           "url": "/models/pirogue_n24_longue_pin_lod1.glb",
-          "kb": 10.1
+          "kb": 2.6
         }
       },
       "placeable": true,
@@ -5726,7 +5744,7 @@
         },
         "lod1": {
           "url": "/models/pirogue_n5_fer_pin_lod1.glb",
-          "kb": 10
+          "kb": 2.5
         }
       },
       "placeable": true,
@@ -5748,7 +5766,7 @@
         },
         "lod1": {
           "url": "/models/pirogue_n7_pin_lod1.glb",
-          "kb": 10
+          "kb": 2.6
         }
       },
       "placeable": true,
@@ -5770,7 +5788,7 @@
         },
         "lod1": {
           "url": "/models/pirogue_n9_bronze_chene_lod1.glb",
-          "kb": 10
+          "kb": 2.5
         }
       },
       "placeable": true,
@@ -5788,11 +5806,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -5810,11 +5828,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -6000,11 +6018,11 @@
       "source": "sanguinetDecor",
       "decorId": "ratelier_outils_gemmeur",
       "url": "/models/sanguinet/ratelier_outils_gemmeur.glb",
-      "kb": 25,
+      "kb": 4.6,
       "lods": {
         "lod0": {
           "url": "/models/sanguinet/ratelier_outils_gemmeur.glb",
-          "kb": 25
+          "kb": 4.6
         }
       },
       "placeable": true,
@@ -6054,11 +6072,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -6076,11 +6094,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_berges_hq.glb",
-      "kb": 298.4,
+      "kb": 266.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_berges_hq.glb",
-          "kb": 298.4
+          "kb": 266.2
         }
       },
       "placeable": true,
@@ -6098,11 +6116,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_berges_hq.glb",
-      "kb": 298.4,
+      "kb": 266.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_berges_hq.glb",
-          "kb": 298.4
+          "kb": 266.2
         }
       },
       "placeable": true,
@@ -6120,11 +6138,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_berges_hq.glb",
-      "kb": 298.4,
+      "kb": 266.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_berges_hq.glb",
-          "kb": 298.4
+          "kb": 266.2
         }
       },
       "placeable": true,
@@ -6142,11 +6160,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_berges_hq.glb",
-      "kb": 298.4,
+      "kb": 266.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_berges_hq.glb",
-          "kb": 298.4
+          "kb": 266.2
         }
       },
       "placeable": true,
@@ -6164,11 +6182,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_berges_hq.glb",
-      "kb": 298.4,
+      "kb": 266.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_berges_hq.glb",
-          "kb": 298.4
+          "kb": 266.2
         }
       },
       "placeable": true,
@@ -6186,11 +6204,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_berges_hq.glb",
-      "kb": 298.4,
+      "kb": 266.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_berges_hq.glb",
-          "kb": 298.4
+          "kb": 266.2
         }
       },
       "placeable": true,
@@ -6248,11 +6266,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_berges_hq.glb",
-      "kb": 298.4,
+      "kb": 266.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_berges_hq.glb",
-          "kb": 298.4
+          "kb": 266.2
         }
       },
       "placeable": true,
@@ -6270,11 +6288,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_berges_hq.glb",
-      "kb": 298.4,
+      "kb": 266.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_berges_hq.glb",
-          "kb": 298.4
+          "kb": 266.2
         }
       },
       "placeable": true,
@@ -6292,11 +6310,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_berges_hq.glb",
-      "kb": 298.4,
+      "kb": 266.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_berges_hq.glb",
-          "kb": 298.4
+          "kb": 266.2
         }
       },
       "placeable": true,
@@ -6314,11 +6332,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_berges_hq.glb",
-      "kb": 298.4,
+      "kb": 266.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_berges_hq.glb",
-          "kb": 298.4
+          "kb": 266.2
         }
       },
       "placeable": true,
@@ -6336,11 +6354,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_berges_hq.glb",
-      "kb": 298.4,
+      "kb": 266.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_berges_hq.glb",
-          "kb": 298.4
+          "kb": 266.2
         }
       },
       "placeable": true,
@@ -6358,11 +6376,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_berges_hq.glb",
-      "kb": 298.4,
+      "kb": 266.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_berges_hq.glb",
-          "kb": 298.4
+          "kb": 266.2
         }
       },
       "placeable": true,
@@ -6380,11 +6398,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_berges_hq.glb",
-      "kb": 298.4,
+      "kb": 266.2,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_berges_hq.glb",
-          "kb": 298.4
+          "kb": 266.2
         }
       },
       "placeable": true,
@@ -6402,11 +6420,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6424,11 +6442,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6446,11 +6464,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6468,11 +6486,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6490,11 +6508,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6512,11 +6530,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6534,11 +6552,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6556,11 +6574,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6578,11 +6596,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6600,11 +6618,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6622,11 +6640,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6644,11 +6662,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6666,11 +6684,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6688,11 +6706,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6710,11 +6728,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6732,11 +6750,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6754,11 +6772,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6776,11 +6794,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6798,11 +6816,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6820,11 +6838,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6842,11 +6860,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6864,11 +6882,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/rochers_moussus_hq.glb",
-      "kb": 560.1,
+      "kb": 557.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/rochers_moussus_hq.glb",
-          "kb": 560.1
+          "kb": 557.7
         }
       },
       "placeable": true,
@@ -6886,11 +6904,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -6908,11 +6926,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -6930,11 +6948,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -6952,11 +6970,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -7068,11 +7086,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -7090,11 +7108,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -7112,11 +7130,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -7224,11 +7242,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -7246,11 +7264,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
         }
       },
       "placeable": true,
@@ -7286,11 +7304,29 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/details_camping_nature_hq.glb",
-      "kb": 725.8,
+      "kb": 701.7,
       "lods": {
         "lod0": {
           "url": "/props_v2/details_camping_nature_hq.glb",
-          "kb": 725.8
+          "kb": 701.7
+        }
+      },
+      "placeable": true,
+      "animated": false
+    },
+    {
+      "id": "props_v2_bois_flotte_plage_hq",
+      "stem": "bois_flotte_plage_hq",
+      "label": "Tronc de bois flotté patiné (HQ)",
+      "layer": "details",
+      "family": "Décors du Lac",
+      "source": "glb",
+      "url": "/props_v2/bois_flotte_plage_hq.glb",
+      "kb": 480.4,
+      "lods": {
+        "lod0": {
+          "url": "/props_v2/bois_flotte_plage_hq.glb",
+          "kb": 480.4
         }
       },
       "placeable": true,
@@ -7348,11 +7384,11 @@
       "source": "sanguinetDecor",
       "decorId": "aire_jeux_balancoire",
       "url": "/models/sanguinet/aire_jeux_balancoire.glb",
-      "kb": 25.6,
+      "kb": 5.5,
       "lods": {
         "lod0": {
           "url": "/models/sanguinet/aire_jeux_balancoire.glb",
-          "kb": 25.6
+          "kb": 5.5
         }
       },
       "placeable": true,
@@ -7442,6 +7478,24 @@
         "lod0": {
           "url": "/props_v2/3dstreet/bench.glb",
           "kb": 46.7
+        }
+      },
+      "placeable": true,
+      "animated": false
+    },
+    {
+      "id": "props_v2_banc_bois_parc_hq",
+      "stem": "banc_bois_parc_hq",
+      "label": "Banc de parc bois patiné (HQ)",
+      "layer": "mobilier",
+      "family": "Mobilier & Équipements",
+      "source": "glb",
+      "url": "/props_v2/banc_bois_parc_hq.glb",
+      "kb": 281.6,
+      "lods": {
+        "lod0": {
+          "url": "/props_v2/banc_bois_parc_hq.glb",
+          "kb": 281.6
         }
       },
       "placeable": true,
@@ -7574,11 +7628,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -7632,11 +7686,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -7744,11 +7798,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -7766,11 +7820,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -7820,11 +7874,11 @@
       "family": "Mobilier & Équipements",
       "source": "glb",
       "url": "/models/lampadaire.glb",
-      "kb": 2.9,
+      "kb": 1.4,
       "lods": {
         "lod0": {
           "url": "/models/lampadaire.glb",
-          "kb": 2.9
+          "kb": 1.4
         }
       },
       "placeable": true,
@@ -7843,6 +7897,24 @@
         "lod0": {
           "url": "/models/voirie_sanguinet/lampadaire_conique_blanc.glb",
           "kb": 38.8
+        }
+      },
+      "placeable": true,
+      "animated": false
+    },
+    {
+      "id": "props_v2_lampadaire_parc_hq",
+      "stem": "lampadaire_parc_hq",
+      "label": "Lampadaire de promenade fonte (HQ)",
+      "layer": "mobilier",
+      "family": "Mobilier & Équipements",
+      "source": "glb",
+      "url": "/props_v2/lampadaire_parc_hq.glb",
+      "kb": 196.4,
+      "lods": {
+        "lod0": {
+          "url": "/props_v2/lampadaire_parc_hq.glb",
+          "kb": 196.4
         }
       },
       "placeable": true,
@@ -7984,11 +8056,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8006,11 +8078,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8028,11 +8100,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8147,11 +8219,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8169,11 +8241,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8191,11 +8263,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8213,11 +8285,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8235,11 +8307,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8257,11 +8329,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8279,11 +8351,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8301,11 +8373,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8323,11 +8395,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8345,11 +8417,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8367,11 +8439,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8389,11 +8461,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8411,11 +8483,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8433,11 +8505,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8455,11 +8527,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8477,11 +8549,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8517,11 +8589,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8539,11 +8611,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8561,11 +8633,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8583,11 +8655,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8605,11 +8677,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8627,11 +8699,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8671,11 +8743,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8784,11 +8856,11 @@
       "source": "sanguinetDecor",
       "decorId": "skatepark_funbox",
       "url": "/models/sanguinet/skatepark_funbox.glb",
-      "kb": 24.5,
+      "kb": 4.4,
       "lods": {
         "lod0": {
           "url": "/models/sanguinet/skatepark_funbox.glb",
-          "kb": 24.5
+          "kb": 4.4
         }
       },
       "placeable": true,
@@ -8809,11 +8881,11 @@
       "source": "sanguinetDecor",
       "decorId": "skatepark_quarter",
       "url": "/models/sanguinet/skatepark_quarter.glb",
-      "kb": 31.7,
+      "kb": 3.6,
       "lods": {
         "lod0": {
           "url": "/models/sanguinet/skatepark_quarter.glb",
-          "kb": 31.7
+          "kb": 3.6
         }
       },
       "placeable": true,
@@ -8887,11 +8959,29 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
+        }
+      },
+      "placeable": true,
+      "animated": false
+    },
+    {
+      "id": "props_v2_table_pique_nique_hq",
+      "stem": "table_pique_nique_hq",
+      "label": "Table de pique-nique bois patiné (HQ)",
+      "layer": "mobilier",
+      "family": "Mobilier & Équipements",
+      "source": "glb",
+      "url": "/props_v2/table_pique_nique_hq.glb",
+      "kb": 505.4,
+      "lods": {
+        "lod0": {
+          "url": "/props_v2/table_pique_nique_hq.glb",
+          "kb": 505.4
         }
       },
       "placeable": true,
@@ -8927,11 +9017,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -8949,11 +9039,11 @@
       "foliage": false,
       "naturalFoliage": false,
       "url": "/props_v2/mobilier_signalisation_hq.glb",
-      "kb": 320.8,
+      "kb": 283.3,
       "lods": {
         "lod0": {
           "url": "/props_v2/mobilier_signalisation_hq.glb",
-          "kb": 320.8
+          "kb": 283.3
         }
       },
       "placeable": true,
@@ -9065,19 +9155,19 @@
       "family": "Quartiers & Rues HQ",
       "source": "glb",
       "url": "/models/rue_grands_lacs.glb",
-      "kb": 1559.6,
+      "kb": 838.9,
       "lods": {
         "lod0": {
           "url": "/models/rue_grands_lacs.glb",
-          "kb": 1559.6
+          "kb": 838.9
         },
         "lod1": {
           "url": "/models/rue_grands_lacs_lod1.glb",
-          "kb": 653.7
+          "kb": 409.3
         },
         "lod2": {
           "url": "/models/rue_grands_lacs_lod2.glb",
-          "kb": 257.2
+          "kb": 161.5
         }
       },
       "placeable": false,
@@ -9099,7 +9189,7 @@
         },
         "lod1": {
           "url": "/models/rue_mairie_intermarche_lod1.glb",
-          "kb": 1013.1
+          "kb": 367
         },
         "lod2": {
           "url": "/models/rue_mairie_intermarche_lod2.glb",
@@ -9160,6 +9250,28 @@
       "triangles": 3430
     },
     {
+      "id": "pack_cottage_oceane_terrasse",
+      "stem": "Cottage_Oceane_Terrasse",
+      "label": "Cabane Océane terrasse bois (HQ)",
+      "layer": "batiments",
+      "family": "Cabanons & Cottages HQ",
+      "source": "pack",
+      "packUrl": "/props_v2/cabanons_camping_landes_hq.glb",
+      "nodeName": "Cottage_Oceane_Terrasse",
+      "foliage": false,
+      "naturalFoliage": false,
+      "url": "/props_v2/cabanons_camping_landes_hq.glb",
+      "kb": 44.6,
+      "lods": {
+        "lod0": {
+          "url": "/props_v2/cabanons_camping_landes_hq.glb",
+          "kb": 44.6
+        }
+      },
+      "placeable": true,
+      "animated": false
+    },
+    {
       "id": "models_sanguinet_cabane_ostreicole_conservatoire",
       "stem": "cabane_ostreicole_conservatoire",
       "label": "Cabane ostréicole",
@@ -9185,6 +9297,50 @@
       "triangles": 2200
     },
     {
+      "id": "pack_cabanon_bois_landais",
+      "stem": "Cabanon_Bois_Landais",
+      "label": "Cabanon / chalet pin des Landes (HQ)",
+      "layer": "batiments",
+      "family": "Cabanons & Cottages HQ",
+      "source": "pack",
+      "packUrl": "/props_v2/cabanons_camping_landes_hq.glb",
+      "nodeName": "Cabanon_Bois_Landais",
+      "foliage": false,
+      "naturalFoliage": false,
+      "url": "/props_v2/cabanons_camping_landes_hq.glb",
+      "kb": 44.6,
+      "lods": {
+        "lod0": {
+          "url": "/props_v2/cabanons_camping_landes_hq.glb",
+          "kb": 44.6
+        }
+      },
+      "placeable": true,
+      "animated": false
+    },
+    {
+      "id": "pack_cabanon_rangement_bois",
+      "stem": "Cabanon_Rangement_Bois",
+      "label": "Cabanon de jardin en pin (HQ)",
+      "layer": "batiments",
+      "family": "Cabanons & Cottages HQ",
+      "source": "pack",
+      "packUrl": "/props_v2/cabanons_camping_landes_hq.glb",
+      "nodeName": "Cabanon_Rangement_Bois",
+      "foliage": false,
+      "naturalFoliage": false,
+      "url": "/props_v2/cabanons_camping_landes_hq.glb",
+      "kb": 44.6,
+      "lods": {
+        "lod0": {
+          "url": "/props_v2/cabanons_camping_landes_hq.glb",
+          "kb": 44.6
+        }
+      },
+      "placeable": true,
+      "animated": false
+    },
+    {
       "id": "models_cabine_changement",
       "stem": "cabine_changement",
       "label": "Cabine Changement",
@@ -9197,6 +9353,24 @@
         "lod0": {
           "url": "/models/cabine_changement.glb",
           "kb": 2.7
+        }
+      },
+      "placeable": true,
+      "animated": false
+    },
+    {
+      "id": "models_mobil_home",
+      "stem": "mobil_home",
+      "label": "Chalet / Mobil-home pin des Landes (HQ)",
+      "layer": "batiments",
+      "family": "Monuments & Commerces HQ",
+      "source": "glb",
+      "url": "/models/mobil_home.glb",
+      "kb": 14.7,
+      "lods": {
+        "lod0": {
+          "url": "/models/mobil_home.glb",
+          "kb": 14.7
         }
       },
       "placeable": true,
@@ -9298,6 +9472,50 @@
       "animated": false
     },
     {
+      "id": "pack_paillote_chaume_landaise",
+      "stem": "Paillote_Chaume_Landaise",
+      "label": "Cottage Paillote toit de chaume (HQ)",
+      "layer": "batiments",
+      "family": "Cabanons & Cottages HQ",
+      "source": "pack",
+      "packUrl": "/props_v2/cabanons_camping_landes_hq.glb",
+      "nodeName": "Paillote_Chaume_Landaise",
+      "foliage": false,
+      "naturalFoliage": false,
+      "url": "/props_v2/cabanons_camping_landes_hq.glb",
+      "kb": 44.6,
+      "lods": {
+        "lod0": {
+          "url": "/props_v2/cabanons_camping_landes_hq.glb",
+          "kb": 44.6
+        }
+      },
+      "placeable": true,
+      "animated": false
+    },
+    {
+      "id": "pack_cottage_premium_solaire",
+      "stem": "Cottage_Premium_Solaire",
+      "label": "Cottage Premium bois brûlé & solaire (HQ)",
+      "layer": "batiments",
+      "family": "Cabanons & Cottages HQ",
+      "source": "pack",
+      "packUrl": "/props_v2/cabanons_camping_landes_hq.glb",
+      "nodeName": "Cottage_Premium_Solaire",
+      "foliage": false,
+      "naturalFoliage": false,
+      "url": "/props_v2/cabanons_camping_landes_hq.glb",
+      "kb": 44.6,
+      "lods": {
+        "lod0": {
+          "url": "/props_v2/cabanons_camping_landes_hq.glb",
+          "kb": 44.6
+        }
+      },
+      "placeable": true,
+      "animated": false
+    },
+    {
       "id": "models_credit_agricole_sanguinet",
       "stem": "credit_agricole_sanguinet",
       "label": "Crédit Agricole Sanguinet HD",
@@ -9313,7 +9531,11 @@
         },
         "lod1": {
           "url": "/models/credit_agricole_sanguinet_lod1.glb",
-          "kb": 414.4
+          "kb": 141.1
+        },
+        "lod2": {
+          "url": "/models/credit_agricole_sanguinet_lod2.glb",
+          "kb": 116.2
         }
       },
       "placeable": true,
@@ -9335,7 +9557,7 @@
         },
         "lod1": {
           "url": "/models/rue_eglise_lac_lod1.glb",
-          "kb": 753.7
+          "kb": 198.4
         },
         "lod2": {
           "url": "/models/rue_eglise_lac_lod2.glb",
@@ -9391,6 +9613,24 @@
         "lod2": {
           "url": "/models/eglise_saint_sauveur_lod2.glb",
           "kb": 39
+        }
+      },
+      "placeable": true,
+      "animated": false
+    },
+    {
+      "id": "props_v2_ponton_bois_lac_hq",
+      "stem": "ponton_bois_lac_hq",
+      "label": "Estacade & ponton bois patiné (HQ)",
+      "layer": "batiments",
+      "family": "Ports & Pontons HQ",
+      "source": "glb",
+      "url": "/props_v2/ponton_bois_lac_hq.glb",
+      "kb": 979,
+      "lods": {
+        "lod0": {
+          "url": "/props_v2/ponton_bois_lac_hq.glb",
+          "kb": 979
         }
       },
       "placeable": true,
@@ -9533,6 +9773,10 @@
         "lod1": {
           "url": "/models/intermarche_sanguinet_lod1.glb",
           "kb": 177.8
+        },
+        "lod2": {
+          "url": "/models/intermarche_sanguinet_lod2.glb",
+          "kb": 123.1
         }
       },
       "placeable": true,
@@ -9571,15 +9815,19 @@
       "family": "Monuments & Commerces HQ",
       "source": "glb",
       "url": "/models/le_sherlock.glb",
-      "kb": 915.1,
+      "kb": 863.7,
       "lods": {
         "lod0": {
           "url": "/models/le_sherlock.glb",
-          "kb": 915.1
+          "kb": 863.7
         },
         "lod1": {
           "url": "/models/le_sherlock_lod1.glb",
-          "kb": 707.7
+          "kb": 231.4
+        },
+        "lod2": {
+          "url": "/models/le_sherlock_lod2.glb",
+          "kb": 174.4
         }
       },
       "placeable": true,
@@ -9755,24 +10003,6 @@
         8.2
       ],
       "triangles": 2332
-    },
-    {
-      "id": "models_mobil_home",
-      "stem": "mobil_home",
-      "label": "Mobil Home",
-      "layer": "batiments",
-      "family": "Monuments & Commerces HQ",
-      "source": "glb",
-      "url": "/models/mobil_home.glb",
-      "kb": 1.9,
-      "lods": {
-        "lod0": {
-          "url": "/models/mobil_home.glb",
-          "kb": 1.9
-        }
-      },
-      "placeable": true,
-      "animated": false
     },
     {
       "id": "pack_canopy_roof_corner",
@@ -10002,15 +10232,19 @@
       "family": "Monuments & Commerces HQ",
       "source": "glb",
       "url": "/models/musee_du_lac_sanguinet.glb",
-      "kb": 589.2,
+      "kb": 563.6,
       "lods": {
         "lod0": {
           "url": "/models/musee_du_lac_sanguinet.glb",
-          "kb": 589.2
+          "kb": 563.6
         },
         "lod1": {
           "url": "/models/musee_du_lac_sanguinet_lod1.glb",
-          "kb": 541.2
+          "kb": 170.3
+        },
+        "lod2": {
+          "url": "/models/musee_du_lac_sanguinet_lod2.glb",
+          "kb": 134
         }
       },
       "placeable": true,
@@ -10068,11 +10302,11 @@
       "family": "Monuments & Commerces HQ",
       "source": "glb",
       "url": "/models/pavillon_octogonal_caton.glb",
-      "kb": 16.3,
+      "kb": 3.4,
       "lods": {
         "lod0": {
           "url": "/models/pavillon_octogonal_caton.glb",
-          "kb": 16.3
+          "kb": 3.4
         }
       },
       "placeable": true,
@@ -10094,7 +10328,11 @@
         },
         "lod1": {
           "url": "/models/pharmacie_sanguinet_lod1.glb",
-          "kb": 470.3
+          "kb": 144.3
+        },
+        "lod2": {
+          "url": "/models/pharmacie_sanguinet_lod2.glb",
+          "kb": 128.6
         }
       },
       "placeable": true,
@@ -10130,15 +10368,19 @@
       "family": "Quartiers & Rues HQ",
       "source": "glb",
       "url": "/models/port_beaurivage_port.glb",
-      "kb": 1805.6,
+      "kb": 983.9,
       "lods": {
         "lod0": {
           "url": "/models/port_beaurivage_port.glb",
-          "kb": 1805.6
+          "kb": 983.9
         },
         "lod1": {
           "url": "/models/port_beaurivage_port_lod1.glb",
-          "kb": 584.5
+          "kb": 476.6
+        },
+        "lod2": {
+          "url": "/models/port_beaurivage_port_lod2.glb",
+          "kb": 328.7
         }
       },
       "placeable": false,
@@ -10152,15 +10394,19 @@
       "family": "Quartiers & Rues HQ",
       "source": "glb",
       "url": "/models/port_beaurivage_veg.glb",
-      "kb": 1709.3,
+      "kb": 1133.7,
       "lods": {
         "lod0": {
           "url": "/models/port_beaurivage_veg.glb",
-          "kb": 1709.3
+          "kb": 1133.7
         },
         "lod1": {
           "url": "/models/port_beaurivage_veg_lod1.glb",
-          "kb": 516.5
+          "kb": 515.6
+        },
+        "lod2": {
+          "url": "/models/port_beaurivage_veg_lod2.glb",
+          "kb": 388.5
         }
       },
       "placeable": false,
@@ -10205,6 +10451,14 @@
         "lod0": {
           "url": "/models/poste_secours_caton.glb",
           "kb": 151.1
+        },
+        "lod1": {
+          "url": "/models/poste_secours_caton_lod1.glb",
+          "kb": 47.5
+        },
+        "lod2": {
+          "url": "/models/poste_secours_caton_lod2.glb",
+          "kb": 47.5
         }
       },
       "placeable": true,
@@ -10262,15 +10516,19 @@
       "family": "Quartiers & Rues HQ",
       "source": "glb",
       "url": "/models/quartier_bourg_est.glb",
-      "kb": 709,
+      "kb": 704.3,
       "lods": {
         "lod0": {
           "url": "/models/quartier_bourg_est.glb",
-          "kb": 709
+          "kb": 704.3
         },
         "lod1": {
           "url": "/models/quartier_bourg_est_lod1.glb",
-          "kb": 315
+          "kb": 219.5
+        },
+        "lod2": {
+          "url": "/models/quartier_bourg_est_lod2.glb",
+          "kb": 146.7
         }
       },
       "placeable": false,
@@ -10284,15 +10542,19 @@
       "family": "Quartiers & Rues HQ",
       "source": "glb",
       "url": "/models/quartier_bourg_nord.glb",
-      "kb": 413.7,
+      "kb": 414.2,
       "lods": {
         "lod0": {
           "url": "/models/quartier_bourg_nord.glb",
-          "kb": 413.7
+          "kb": 414.2
         },
         "lod1": {
           "url": "/models/quartier_bourg_nord_lod1.glb",
-          "kb": 172.3
+          "kb": 130.3
+        },
+        "lod2": {
+          "url": "/models/quartier_bourg_nord_lod2.glb",
+          "kb": 96
         }
       },
       "placeable": false,
@@ -10306,15 +10568,19 @@
       "family": "Quartiers & Rues HQ",
       "source": "glb",
       "url": "/models/quartier_bourg_ouest.glb",
-      "kb": 1419.8,
+      "kb": 1418.8,
       "lods": {
         "lod0": {
           "url": "/models/quartier_bourg_ouest.glb",
-          "kb": 1419.8
+          "kb": 1418.8
         },
         "lod1": {
           "url": "/models/quartier_bourg_ouest_lod1.glb",
-          "kb": 626.7
+          "kb": 440.5
+        },
+        "lod2": {
+          "url": "/models/quartier_bourg_ouest_lod2.glb",
+          "kb": 299.5
         }
       },
       "placeable": false,
@@ -10328,15 +10594,19 @@
       "family": "Quartiers & Rues HQ",
       "source": "glb",
       "url": "/models/quartier_caton_sud.glb",
-      "kb": 1477.7,
+      "kb": 1480.4,
       "lods": {
         "lod0": {
           "url": "/models/quartier_caton_sud.glb",
-          "kb": 1477.7
+          "kb": 1480.4
         },
         "lod1": {
           "url": "/models/quartier_caton_sud_lod1.glb",
-          "kb": 647.2
+          "kb": 458.9
+        },
+        "lod2": {
+          "url": "/models/quartier_caton_sud_lod2.glb",
+          "kb": 308.5
         }
       },
       "placeable": false,
@@ -10350,15 +10620,19 @@
       "family": "Quartiers & Rues HQ",
       "source": "glb",
       "url": "/models/quartier_estey_ouest.glb",
-      "kb": 550.7,
+      "kb": 516.7,
       "lods": {
         "lod0": {
           "url": "/models/quartier_estey_ouest.glb",
-          "kb": 550.7
+          "kb": 516.7
         },
         "lod1": {
           "url": "/models/quartier_estey_ouest_lod1.glb",
-          "kb": 254.1
+          "kb": 185
+        },
+        "lod2": {
+          "url": "/models/quartier_estey_ouest_lod2.glb",
+          "kb": 125.6
         }
       },
       "placeable": false,
@@ -10372,15 +10646,19 @@
       "family": "Quartiers & Rues HQ",
       "source": "glb",
       "url": "/models/quartier_nord_est.glb",
-      "kb": 1098.8,
+      "kb": 1078.4,
       "lods": {
         "lod0": {
           "url": "/models/quartier_nord_est.glb",
-          "kb": 1098.8
+          "kb": 1078.4
         },
         "lod1": {
           "url": "/models/quartier_nord_est_lod1.glb",
-          "kb": 513.9
+          "kb": 351.3
+        },
+        "lod2": {
+          "url": "/models/quartier_nord_est_lod2.glb",
+          "kb": 225
         }
       },
       "placeable": false,
@@ -10394,15 +10672,19 @@
       "family": "Quartiers & Rues HQ",
       "source": "glb",
       "url": "/models/quartier_nord_ouest.glb",
-      "kb": 978.8,
+      "kb": 967.5,
       "lods": {
         "lod0": {
           "url": "/models/quartier_nord_ouest.glb",
-          "kb": 978.8
+          "kb": 967.5
         },
         "lod1": {
           "url": "/models/quartier_nord_ouest_lod1.glb",
-          "kb": 437
+          "kb": 295.7
+        },
+        "lod2": {
+          "url": "/models/quartier_nord_ouest_lod2.glb",
+          "kb": 198.3
         }
       },
       "placeable": false,
@@ -10416,15 +10698,19 @@
       "family": "Quartiers & Rues HQ",
       "source": "glb",
       "url": "/models/quartier_pavillon_lac.glb",
-      "kb": 132.7,
+      "kb": 133.1,
       "lods": {
         "lod0": {
           "url": "/models/quartier_pavillon_lac.glb",
-          "kb": 132.7
+          "kb": 133.1
         },
         "lod1": {
           "url": "/models/quartier_pavillon_lac_lod1.glb",
-          "kb": 56.9
+          "kb": 47.6
+        },
+        "lod2": {
+          "url": "/models/quartier_pavillon_lac_lod2.glb",
+          "kb": 38.8
         }
       },
       "placeable": false,
@@ -10446,7 +10732,7 @@
         },
         "lod1": {
           "url": "/models/rond_point_mairie_lod1.glb",
-          "kb": 1185.6
+          "kb": 325.9
         },
         "lod2": {
           "url": "/models/rond_point_mairie_lod2.glb",
@@ -10472,7 +10758,7 @@
         },
         "lod1": {
           "url": "/models/rue_cafe_eglise_lod1.glb",
-          "kb": 917.9
+          "kb": 293.8
         },
         "lod2": {
           "url": "/models/rue_cafe_eglise_lod2.glb",
@@ -10734,11 +11020,15 @@
       "family": "Voitures Blender HQ",
       "source": "glb",
       "url": "/models/car_mercedes_ss_roadster.glb",
-      "kb": 1238.6,
+      "kb": 826.2,
       "lods": {
         "lod0": {
           "url": "/models/car_mercedes_ss_roadster.glb",
-          "kb": 1238.6
+          "kb": 826.2
+        },
+        "lod1": {
+          "url": "/models/car_mercedes_ss_roadster_lod1.glb",
+          "kb": 312.6
         }
       },
       "placeable": true,
@@ -10990,15 +11280,15 @@
       "family": "Voitures Blender HQ",
       "source": "glb",
       "url": "/models/car_golf_cart.glb",
-      "kb": 104.5,
+      "kb": 103.8,
       "lods": {
         "lod0": {
           "url": "/models/car_golf_cart.glb",
-          "kb": 104.5
+          "kb": 103.8
         },
         "lod1": {
           "url": "/models/car_golf_cart_lod1.glb",
-          "kb": 79
+          "kb": 79.1
         }
       },
       "placeable": true,
@@ -11012,11 +11302,15 @@
       "family": "Voitures Blender HQ",
       "source": "glb",
       "url": "/models/car_vw_crafter_van.glb",
-      "kb": 2002.5,
+      "kb": 1187.6,
       "lods": {
         "lod0": {
           "url": "/models/car_vw_crafter_van.glb",
-          "kb": 2002.5
+          "kb": 1187.6
+        },
+        "lod1": {
+          "url": "/models/car_vw_crafter_van_lod1.glb",
+          "kb": 519
         }
       },
       "placeable": true,
@@ -11030,11 +11324,15 @@
       "family": "Voitures Blender HQ",
       "source": "glb",
       "url": "/models/car_vw_golf_r_variant.glb",
-      "kb": 1066,
+      "kb": 840.4,
       "lods": {
         "lod0": {
           "url": "/models/car_vw_golf_r_variant.glb",
-          "kb": 1066
+          "kb": 840.4
+        },
+        "lod1": {
+          "url": "/models/car_vw_golf_r_variant_lod1.glb",
+          "kb": 408.8
         }
       },
       "placeable": true,

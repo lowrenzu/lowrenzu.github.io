@@ -1,0 +1,1 @@
+var e=Object.freeze({cars:!1,people:!1,boats:!1,birds:!1,superfluousProps:!1,guidedTour:!1,annexPages:!1}),t=[`index.html`,`visite.html`,`bibliotheque.html`];export{t as n,e as t};

@@ -1,0 +1,1 @@
+export{n as createLakePostComposer}from"./lakePostComposer-BMFAyqiW.js";

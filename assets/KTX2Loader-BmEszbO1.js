@@ -1,0 +1,1 @@
+export{t as KTX2Loader}from"./three-loaders-CQj4a5SW.js";
